@@ -1,1 +1,40 @@
-mnjjnjnj
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>....</title>
+  <link rel="stylesheet" href="techstore.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-header container">
+      <div class="logo">TechStore</div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Tìm kiếm sản phẩm" />
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+
+      <div class="header-actions">
+        <a href="#" class="header-action">
+          <i class="fa-regular fa-user"></i>
+          <span>Đăng nhập</span>
+        </a>
+        <a href="#" class="header-action">
+          <i class="fa-regular fa-heart"></i>
+          <span>Yêu thích</span>
+        </a>
+        <a href="#" class="header-action">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span>Giỏ hàng</span>
+        </a>
+      </div>
+    </div>
+
+
+
